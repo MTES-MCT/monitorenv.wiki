@@ -149,7 +149,7 @@ Chaque tâche est écrite comme un flux Prefect qui extrait des données (de sou
 Les flux  sont composés de tâches typiquement écrites comme des fonctions python pures. L'interface utilisateur (accès restreint) permet aux administrateurs de visualiser chaque flux sous la forme d'un diagramme des tâches qui le composent, de surveiller leur exécution, de consulter les journaux et de déboguer en cas d'échec de l'exécution d'un flux...
 
 
-### Liste des flux :
+### Liste des flux
 
 -  admin_areas,
 -  amp_cacem,
@@ -171,7 +171,7 @@ Les flux  sont composés de tâches typiquement écrites comme des fonctions pyt
 -  three_hundred_meters_areas,
 -  update_departments_and_facades,  //lancer manuellement
 
-### Détail des flux :
+### Détail des flux
 
 * Administrative areas: 
 
