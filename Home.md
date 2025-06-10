@@ -6,7 +6,7 @@ Vous retouverez ici toute la documentation technique et fonctionnelle relative a
    * [Principales fonctionnalités](https://github.com/MTES-MCT/monitorenv/wiki/Principales-fonctionnalit%C3%A9s)
    * Démo générale
 
-## Architecture
+## [Architecture](https://github.com/MTES-MCT/monitorenv/wiki/Architecture)
    * Schéma
      * Périmètre de l’application
      * Sources externes de données
