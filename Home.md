@@ -1,9 +1,9 @@
 Bienvenue sur le Wiki du projet MonitorEnv. 
 
-Vous retouverez ici toute la documentation technique et fonctionnelle relative au projet.
+Vous retrouverez ici toute la documentation technique et fonctionnelle relative au projet.
 
-## Introduction
-   * [Principales fonctionnalités](https://github.com/MTES-MCT/monitorenv/wiki/Principales-fonctionnalit%C3%A9s)
+## [Introduction](https://github.com/MTES-MCT/monitorenv/wiki/Introduction)
+   * Principales fonctionnalités
    * Démo générale
 
 ## [Architecture](https://github.com/MTES-MCT/monitorenv/wiki/Architecture)
