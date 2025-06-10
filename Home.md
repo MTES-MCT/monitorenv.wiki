@@ -1,3 +1,34 @@
-Welcome to the monitorenv wiki!
-This schema describes the elements "mission", "surveillance action", and "control action" used in the app :
-![image](https://github.com/MTES-MCT/monitorenv/assets/27647971/74ef8aa3-add3-4119-b375-d9d8ad188e8f)
+Bienvenue sur le Wiki du projet MonitorEnv. 
+
+Vous retouverez ici toute la documentation technique et fonctionnelle relative au projet.
+
+## Introduction
+   * Principales fonctionnalités
+   * Démo générale
+
+## Architecture
+   * Schéma
+     * Périmètre de l’application
+     * Sources externes de données
+     * Consommateurs de nos API
+   * Front
+   * Back
+     * APIs
+   * Data
+     * Flows
+     * Schéma de BDD avec une date
+
+## CI/CD
+   * Détail du workflow
+   * Hooks
+
+## Hébergement On-Premise
+   * Organisation des déploiements
+   * Gestion des logs
+   * Back-up
+   * Sécurité
+
+## Contribution
+   * Initier le projet
+   * Contribuer au projet
+
