@@ -7,7 +7,7 @@
 Les agents du CACEM ont un rôle de rapportage des missions effectuées par les unités sur le terrain. Y sont renseignées les dates la zone couverte par la mission et l'unité en charge, ainsi que les différentes actions effectuées lors de cette mission : 
    - Actions de surveillance
    - Actions de contrôle, qui peuvent amener à la rédaction de procès verbaux en cas d'infraction
-   - Autres actions rensiegnées par l'unité elle-même ou le CNSP (hors scope MonitorEnv)
+   - Autres actions renseignées par l'unité elle-même ou le CNSP (hors scope MonitorEnv)
 
 ## Signalement
 
@@ -39,13 +39,13 @@ L'affichage sur la cartographie de différents secteurs locaux permet d'avoir un
 
 ## Couches cartographiques
 
-Les couches coartographiques sont séparées en deux tyoes de couches : 
+Les couches cartographiques sont séparées en deux types de couches : 
     - Les zones réglementaires: Zones ayant des réglementations particulières
     - Les AMP (Aire Marine Protégée)
 
 ## Unités de contrôle
 
-La fiche des unités de contrôle permet d'administrer les contacts et moyen de chaque unité. Les contacts peuvent servir d'adresse de diffusion pour recevoir les bilans hebdomadaire des missions et contrôles réalisés. Il est possible de créer une mission depuis la fiche unité et de voir la liste des missions réallisées par cette unité.
+La fiche des unités de contrôle permet d'administrer les contacts et moyen de chaque unité. Les contacts peuvent servir d'adresse de diffusion pour recevoir les bilans hebdomadaire des missions et contrôles réalisés. Il est possible de créer une mission depuis la fiche unité et de voir la liste des missions réalisées par cette unité.
 
 ## Backoffice
 
@@ -56,18 +56,15 @@ Le backoffice permet d'administrer :
 
 ## Authentification
 
-L'application sera prochainement "cerbérisée", cerbère étant le nom du poaatil d'authentification du gouvernement francças
+L'application est en cours de connexion à Proconnect, portail d'authentification du gouvernement français.
     
 
 ## MonitorExt
 
-L'application est ouverte, avec une authentifaction, à certaines administrations ou organismes externes (DMl, Gendarmerie, OFB par exemple). L'accès est restreint est restreint à la consulations des couches cartographiques, zones adminisatrives et sémaphores. Le but étant de permettre à un maximum d'acteurs d'avoir accès aux réglementations définies dans les différentes couches en vue d'accroître leurs connaissances terrain.
+L'application est ouverte, avec une authentification, à certaines administrations ou organismes externes (DMl, Gendarmerie, OFB par exemple). L'accès est restreint est restreint à la consultations des couches cartographiques, zones administratives et sémaphores. Le but étant de permettre à un maximum d'acteurs d'avoir accès aux réglementations définies dans les différentes couches en vue d'accroître leurs connaissances terrain.
 
 
 ## Analyse des données
 
-Mise à part la partie opérationnelle pour faciliter le travail des agents du CACEM et orienter/ appuyer au mieux les unités sur le terrain, l'application MonitorEnv a vocation à permettre l'analyse de toutes ses données via l'outil Metabase. Cet outil permet la visualisation des données pour une meilleure analyse des données de contrôle, une aide à la décision et une définiton des plans de contrôle.
-
-
-
+Mise à part la partie opérationnelle pour faciliter le travail des agents du CACEM et orienter/ appuyer au mieux les unités sur le terrain, l'application MonitorEnv a vocation à permettre l'analyse de toutes ses données via l'outil Metabase. Cet outil permet la visualisation des données pour une meilleure analyse des données de contrôle, une aide à la décision et une définition des plans de contrôle.
 
