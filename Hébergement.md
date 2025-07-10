@@ -7,7 +7,7 @@ avec notre application.
 ## Informations générales
 
 L'accès à l'application se fait via le navigateur en https. Les utilisateurs doivent pouvoir accéder à l'application via
-le Réseau Interministériel de l'Etat (RIE).
+le Réseau Interministériel de l'État (RIE).
 
 ## Spécificité du serveur
 
@@ -38,5 +38,5 @@ son bon fonctionnement soient présentes sur la machine hôte.
 ## Sécurité
 
 L'application est en phase d'homologation afin d'être connecté au
-service [Cerbère](https://authentification.din.developpement-durable.gouv.fr/authSAML/cgu.do).
-En local, une instance Keycloak fait office de pro
+service [Proconnect](https://www.proconnect.gouv.fr/).
+Pour l'instant une "Basic Auth" fait office de sécurité
