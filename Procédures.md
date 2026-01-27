@@ -28,8 +28,16 @@ nb: on se connecte sur la base postgres, qui permettra d'exécuter la requête `
 
 `pg_restore -h localhost -U postgres -d postgres -C -c $BACKUP_PATH/monitorenvdb.custom`
 
-## Commandes depuis le container (non testées)
+## Commandes depuis le container
 
 `docker exec monitorenv_database sh -c "psql -h localhost  -U $POSTGRES_USER -f $BACKUP_PATH/globals.sql"`
 
 `docker exec monitorenv_database sh -c "pg_restore -h localhost -U $POSTGRES_USER -d postgres -C -c $BACKUP_PATH/monitorenvdb.custom"`
+
+## Commandes pour altérer le mot de passe en cas de dump avec rôles
+
+Se connecter à la base de données en mode interactif
+`docker exec -it monitorenv_database sh -c "psql -h localhost -U $POSTGRES_USER -d postgres"`
+
+Modifier le mot de passe de l'utilisateur souhaité pour le faire correspondre avec celui de l'application
+`ALTER USER <user> WITH PASSWORD '<new_password>';`
