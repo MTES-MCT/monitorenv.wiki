@@ -68,3 +68,6 @@ L'application est ouverte, avec une authentification, à certaines administratio
 
 Mise à part la partie opérationnelle pour faciliter le travail des agents du CACEM et orienter/ appuyer au mieux les unités sur le terrain, l'application MonitorEnv a vocation à permettre l'analyse de toutes ses données via l'outil Metabase. Cet outil permet la visualisation des données pour une meilleure analyse des données de contrôle, une aide à la décision et une définition des plans de contrôle.
 
+## Schéma
+![monitorenv_simplified](https://github.com/user-attachments/assets/41a5d1ee-248b-465b-a24e-ffc93f64057f)
+
