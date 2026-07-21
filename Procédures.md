@@ -30,9 +30,13 @@ nb: on se connecte sur la base postgres, qui permettra d'exécuter la requête `
 
 ## Commandes depuis le container
 
-`docker exec monitorenv_database sh -c "psql -h localhost  -U $POSTGRES_USER -f $BACKUP_PATH/globals.sql"`
+Vérifier le chemin du fichier sur le serveur et le volume du container dans le fichier docker-compose
 
-`docker exec monitorenv_database sh -c "pg_restore -h localhost -U $POSTGRES_USER -d postgres -C -c $BACKUP_PATH/monitorenvdb.custom"`
+VOLUME_PATH=chemin du volume qui fait référence au back_up
+
+`docker exec monitorenv_database sh -c "psql -h localhost  -U $POSTGRES_USER -f $VOLUME_PATH/globals.sql"`
+
+`docker exec monitorenv_database sh -c "pg_restore -h localhost -U $POSTGRES_USER -d postgres -C -c $VOLUME_PATH/monitorenvdb.custom"`
 
 ## Commandes pour altérer le mot de passe en cas de dump avec rôles
 
