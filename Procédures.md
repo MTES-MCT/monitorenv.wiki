@@ -17,7 +17,7 @@ Terminer les connexions au service postgres
 
 Supprimer la base de données monitorenvdb
 
-- `docker exec monitorenv_database sh -c "psql -h localhost -U postgres -c \"DROP DATABASE monitorenvdb;\"`
+- `docker exec monitorenv_database sh -c "psql -h localhost -U postgres -c \"DROP DATABASE monitorenvdb;\""`
 
 exporter le chemin du répertoire contenant la sauvegarde à restaurer
 `export BACKUP_PATH=/home/monitorenv/backup_prod/2023-06-06/2023-06-05-daily` (without trailing/leading slash)
