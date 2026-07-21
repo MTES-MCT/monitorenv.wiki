@@ -4,6 +4,7 @@ Les commandes ont été testées en intégration uniquement.
 Vérifier le chemin du fichier sur le serveur et le volume du container dans le fichier docker-compose
 
 `export VOLUME_PATH=chemin du volume qui fait référence au back_up (voir docker-compose)`
+`export POSTGRES_USER=postgres`
 
 Arrêter les services accédant à la bdd :
 
